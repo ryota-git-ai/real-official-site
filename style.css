@@ -1193,6 +1193,14 @@ padding:0 20px;
     gap: 18px;
 }
 
+
+/* RECORD：スマホ版の不自然な改行を防止 */
+#record .fight h1,
+#record .fight h2{
+    white-space: nowrap;
+}
+
+
 .hamburger{
 
 display:block;
