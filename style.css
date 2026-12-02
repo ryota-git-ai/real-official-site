@@ -319,17 +319,45 @@ NEWS
 
 
 .news-list{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
 
+    /* 2件分を表示する高さ */
+    max-height: 520px;
 
-display:flex;
+    /* NEWS欄の中だけスクロール */
+    overflow-y: auto;
 
+    /* スクロール時の余白 */
+    padding: 0 10px 10px 0;
 
-flex-direction:column;
+    /* スクロールを滑らかに */
+    scroll-behavior: smooth;
+}
 
+/* スクロールバー */
+.news-list::-webkit-scrollbar{
+    width: 6px;
+}
 
-gap:25px;
+.news-list::-webkit-scrollbar-track{
+    background: #222;
+    border-radius: 10px;
+}
 
+.news-list::-webkit-scrollbar-thumb{
+    background: #777;
+    border-radius: 10px;
+}
 
+.news-list::-webkit-scrollbar-thumb:hover{
+    background: #aaa;
+}
+
+/* NEWSカードのサイズを固定 */
+.news-card{
+    flex-shrink: 0;
 }
 
 
@@ -499,13 +527,43 @@ Record
 
 
 .record-list{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
 
-display:flex;
+    /* 上位2試合分を表示 */
+    max-height: 650px;
 
-flex-direction:column;
+    /* RECORD欄内だけスクロール */
+    overflow-y: auto;
 
-gap:30px;
+    padding: 0 10px 10px 0;
 
+    scroll-behavior: smooth;
+}
+
+/* スクロールバー */
+.record-list::-webkit-scrollbar{
+    width: 6px;
+}
+
+.record-list::-webkit-scrollbar-track{
+    background: #222;
+    border-radius: 10px;
+}
+
+.record-list::-webkit-scrollbar-thumb{
+    background: #777;
+    border-radius: 10px;
+}
+
+.record-list::-webkit-scrollbar-thumb:hover{
+    background: #aaa;
+}
+
+/* 各試合カードのサイズを維持 */
+.record-list .fight{
+    flex-shrink: 0;
 }
 
 
@@ -1123,8 +1181,17 @@ padding:0 20px;
 }
 
 
+/* NEWS：スマートフォン */
+.news-list{
+    max-height: 480px;
+    gap: 18px;
+}
 
-
+/* RECORD：スマートフォン */
+.record-list{
+    max-height: 600px;
+    gap: 18px;
+}
 
 .hamburger{
 
